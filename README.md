@@ -1,16 +1,21 @@
-## Hi there 👋
+# Ola, eu sou o Eduardo!
+### Desenvolvedor Full-Stack | Designer UI/UX | Fundador da LunaStudio
 
-<!--
-**Eduardo39eir/Eduardo39eir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Eu crio experiencias modernas, com design Mobile-First, interfaces limpas e solucoes inteligentes tanto no front-end quanto no back-end.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Minhas Habilidades (Tech Stack)
+
+* **Front-end**: HTML5, CSS3 (Grid/Flexbox), Bootstrap e designs modernos (estilo Duolingo e Glassmorphism).
+* * **Back-end & Banco**: Node.js e Supabase.
+  * * **Deploy / Ferramentas**: Git, GitHub, Vercel e Render.
+   
+    * ---
+   
+    * ### Projetos de Peso (Meu Portfolio Real)
+   
+    * * **LunaStudio**: Meu estudio focado em desenvolvimento web e branding.
+      * * **Plataformas de Saude / Advocacia**: Sites profissionais e Mobile-First criados para clientes reais (como psicologas e advogadas).
+        * * **Komissa**: A plataforma para comissoes de formatura com interface gamificada estilo Duolingo.
+          * * **Dashboard UNESP**: O painel de controle interativo para gestao de estoque e alertas criticos.
